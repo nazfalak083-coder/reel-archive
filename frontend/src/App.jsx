@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import ChatWidget from './ChatWidget.jsx'
 
-const API_BASE = 'http://localhost:8000'
+const API_BASE = 'https://reel-archive-production.up.railway.app'
 
 const GENRE_FILTERS = [
   'Action',
